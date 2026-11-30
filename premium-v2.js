@@ -4,8 +4,9 @@
 
 (function () {
 
-  /* Himmel-Hintergrund */
-  const stars = document.createElement("div");
+  /* Beige-Hintergrund */
+
+const stars = document.createElement("div");
 
   stars.innerHTML = `
     <style>
