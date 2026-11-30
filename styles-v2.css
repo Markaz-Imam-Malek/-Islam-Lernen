@@ -674,3 +674,12 @@ body::after {
   background-image: none !important;
 }
 
+/* HADITH - DARK TEXT FIX */
+
+.markaz-hadith-card,
+.markaz-hadith-card * {
+  color: #244936 !important;
+  -webkit-text-fill-color: #244936 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
