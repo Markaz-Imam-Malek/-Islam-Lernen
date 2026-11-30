@@ -597,16 +597,7 @@ details,
   background: #FFFDF8 !important;
 }
 
-/* Keep night background */
-body {
-  background: linear-gradient(
-    180deg,
-    #050d18 0%,
-    #102544 45%,
-    #183b66 75%,
-    #050d18 100%
-  ) fixed !important;
-}
+
 /* MARKAZ IMAM MALIK - HIJRI CALENDAR */
 
 .markaz-dashboard .markaz-widget {
