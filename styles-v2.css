@@ -527,18 +527,8 @@ details[open] * {
 details summary {
   color: #111111 !important;
   -webkit-text-fill-color: #111111 !important;
-}
 
-/* الحفاظ على الخلفية الليلية */
-body {
-  background: linear-gradient(
-    180deg,
-    #050d18,
-    #102544,
-    #183b66,
-    #050d18
-  ) !important;
-}
+
 
 /* ======================================
    MARKAZ IMAM MALIK
