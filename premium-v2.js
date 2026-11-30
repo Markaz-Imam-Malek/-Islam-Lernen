@@ -11,22 +11,13 @@
     <style>
 
       body{
-        background:
-        linear-gradient(
-        180deg,
-        #07111f 0%,
-        #102544 40%,
-        #183b66 70%,
-        #08111d 100%) !important;
-      }
+  background: #F7F2E8 !important;
+  background-image: none !important;
+}
 
-      .markaz-stars{
-        position:fixed;
-        inset:0;
-        pointer-events:none;
-        z-index:-1;
-        overflow:hidden;
-      }
+    .markaz-stars{
+  display:none !important;
+}
 
       .markaz-stars span{
         position:absolute;
